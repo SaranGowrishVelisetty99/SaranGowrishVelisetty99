@@ -2,7 +2,7 @@ Hey there!
 I am Saran Gowrish Velisetty.
 I am a B.Tech Information Technology student, developer, and AI enthusiast who believes that technology is most impactful when it solves real-world problems.
 
-My journey in programming began in 2020, and since then, I have spent thousands of hours learning, building, and experimenting with technology. What started as curiosity has grown into a passion for software development, artificial intelligence, and problem-solving. Over the years, I have built 40+ projects ranging from responsive websites and mobile applications to AI-powered systems, while continuously expanding my knowledge across different domains of computer science.
+My journey in programming began in 2020, and since then, I have spent thousands of hours learning, building, and experimenting with technology. What started as curiosity has grown into a passion for software development, artificial intelligence, and problem-solving. Over the years, I have built many projects ranging from responsive websites and mobile applications to AI-powered systems, while continuously expanding my knowledge across different domains of computer science.
 
 I enjoy working with technologies such as Python, C++, Java, JavaScript, React, Node.js, Firebase, TensorFlow, and modern AI frameworks. My interests span Full-Stack Development, Machine Learning, Deep Learning, Computer Vision, Generative AI, and Intelligent Systems.
 
